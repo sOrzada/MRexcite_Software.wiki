@@ -20,3 +20,21 @@ In the menu bar you have several options:
     * Quit: Will switch everything back to vendor system and end the program
 * Shim
     * Load shim: Will load a shim file
+    * Set CP+ Mode: Geometric CP+ mode for the 32ch array.
+    * Set simple TIAMO: Simple TIAMO with CP+ and CP2+
+    * Pulse Info: Not implemented
+* Trigger
+    * Reset Trigger: Will reset the counters in all Modulators to the first set
+    * Send Trigger: Will send a single trigger to all modulators (increments counters)
+    * Go to position: Will reset the counters and then send the according number of triggers
+* Configuration (Warning: Only for advanced users!)
+    * Advanced User: Will ask for a password to allow access to advanced functions
+    * Address Test: Several functions to test hardware addresses
+    * General Settings: Full access to test functionality
+    * Zero Offset Calibration: Calibrate the LO feedthrough of thr Modulators
+    * Linearity Calibration: Calibrate for the non-linearities of the amplifiers and modulators in full modulation mode
+    * Modulators Calibration: Calibrate for the inaccuracies of the modulators in hybrid modulation mode
+* Help
+    * Help: Opens your browser and leads you to this wiki
+    * Info: Opens an info window
+
