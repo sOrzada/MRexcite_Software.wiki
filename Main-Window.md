@@ -15,7 +15,7 @@ On the right you get information on the current status and settings of the syste
 
 In the menu bar you have several options:
 * File
- * Load System State: Not implemented
+** Load System State: Not implemented
  * Save System State: Not implemented
  * Quit: Will switch everything back to vendor system and end the program
 * Shim
