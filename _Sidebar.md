@@ -1,1 +1,1 @@
-[Software](/Software)
+[Software](https://github.com/sOrzada/MRexcite_Software/wiki/Software)
