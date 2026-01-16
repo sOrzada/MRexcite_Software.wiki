@@ -1,3 +1,9 @@
 Welcome to the MRexcite wiki!
 
-In the future, this Wiki will help you use the MRexcite System.
+This page is intended to help you use the MRexcite
+
+[Software](https://github.com/sOrzada/MRexcite_Software/wiki/Software)
+
+and 
+
+Hardware
