@@ -24,7 +24,7 @@ In the menu bar you have several options:
     * Set simple TIAMO: Simple TIAMO with CP+ and CP2+
     * Pulse Info: Not implemented
 * Trigger
-    * Reset Trigger: Will reset the counters in all [Modulators](modulator) to the first set
+    * Reset Trigger: Will reset the counters in all [Modulators](modulators) to the first set
     * Send Trigger: Will send a single trigger to all modulators (increments counters)
     * Go to position: Will reset the counters and then send the according number of triggers
 * Configuration (Warning: Only for advanced users!)
