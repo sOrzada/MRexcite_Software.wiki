@@ -19,7 +19,7 @@ In the menu bar you have several options:
     * Save System State: Not implemented
     * Quit: Will switch everything back to vendor system and end the program
 * Shim
-    * Load shim: Will load a shim file
+    * Load shim: Will load a [shim file](shim-file)
     * Set CP+ Mode: Geometric CP+ mode for the 32ch array.
     * Set simple TIAMO: Simple TIAMO with CP+ and CP2+
     * Pulse Info: Not implemented
