@@ -22,7 +22,7 @@ In the menu bar you have several options:
     * Load shim: Will load a [shim file](shim-file)
     * Set CP+ Mode: Geometric CP+ mode for the 32ch array.
     * Set simple TIAMO: Simple TIAMO with CP+ and CP2+
-    * Pulse Info: Not implemented
+    * [Pulse Info](Pulse_Info): shows information on the pulse samples currently loaded into the modulators
 * Trigger
     * Reset Trigger: Will reset the counters in all [Modulators](modulators) to the first set
     * Send Trigger: Will send a single trigger to all modulators (increments counters)
